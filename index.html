@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rizal Works And life</title>
+
+    <style>
+
+        /* =====================================
+           EASY COLORS TO CHANGE
+        ===================================== */
+
+        :root {
+            --main-color: #1E3A8A;
+            --accent-color: #f3d36b;
+            --background-color: #f5f5f5;
+            --card-color: #ffffff;
+            --text-color: #333333;
+        }
+
+
+        /* =====================================
+           BASIC SETTINGS
+        ===================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+
+        /* =====================================
+           HEADER
+        ===================================== */
+
+        header {
+            background-color: var(--main-color);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+
+        /* =====================================
+           NAVIGATION
+        ===================================== */
+
+        nav {
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: var(--main-color);
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            color: #333;
+            text-decoration: underline;
+        }
+
+
+        /* =====================================
+           MAIN CONTAINER
+        ===================================== */
+
+        .container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 20px;
+}
+
+        /* =====================================
+           INTRODUCTION
+        ===================================== */
+
+        .intro {
+            background-color: var(--card-color);
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+
+        .intro h2 {
+            color: var(--main-color);
+            margin-bottom: 15px;
+        }
+
+
+        /* =====================================
+           CORE VALUE CARD
+        ===================================== */
+
+       .value-card img {
+    width: 80%;
+    height: 800px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    background-color: #eeeeee;
+    margin: 30px auto;
+}
+        .value-card img {
+            width: 80%;
+            height: 800px;
+            object-fit: cover;
+            display: block;
+            margin: 30px auto;
+        }
+
+        .value-content {
+    background-color: white;
+    padding: 30px;
+    margin-top: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: 30px auto;
+}
+        .value-content h2 {
+            color: var(--main-color);
+            font-size: 30px;
+            margin-bottom: 3px;
+        }
+
+        .value-content h3 {
+            color: #666;
+            font-size: 17px;
+            margin-bottom: 18px;
+        }
+
+        .value-content p {
+            text-align: justify;
+        }
+
+        .highlight {
+            color: var(--main-color);
+            font-weight: bold;
+        }
+
+
+        /* =====================================
+           UB ATTRIBUTES - BEST
+        ===================================== */
+
+        .attributes-section {
+            background-color: white;
+            padding: 35px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-top: 50px;
+        }
+
+        .attributes-section h2 {
+            text-align: center;
+            color: var(--main-color);
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .attributes-intro {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .attributes-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .attribute-card {
+            background-color: #f8f8f8;
+            border: 1px solid #ddd;
+            border-top: 5px solid var(--main-color);
+            border-radius: 8px;
+            padding: 25px 15px;
+            text-align: center;
+        }
+
+        .attribute-card .letter {
+            font-size: 42px;
+            font-weight: bold;
+            color: var(--main-color);
+            margin-bottom: 5px;
+        }
+
+        .attribute-card h3 {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        .attribute-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        footer {
+            background-color: var(--main-color);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+
+        /* =====================================
+           MOBILE
+        ===================================== */
+
+        @media (max-width: 800px) {
+
+            .attributes-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
+
+
+        @media (max-width: 550px) {
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            .value-card img {
+                height: 230px;
+            }
+
+            .attributes-container {
+                grid-template-columns: 1fr;
+            }
+
+            .value-content {
+                padding: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         HEADER
+    ===================================== -->
+
+    <header>
+
+        <h1>University of Batangas</h1>
+
+        <p>
+            Rizal Works and life
+        </p>
+
+    </header>
+
+
+    <!-- =====================================
+         NAVIGATION
+    ===================================== -->
+
+    <nav>
+
+        <a href="#faith">
+            Faith in God
+        </a>
+
+        <a href="#wisdom">
+            Love of Wisdom
+        </a>
+
+        <a href="#service">
+            Service to Fellowmen
+        </a>
+
+        <a href="#attributes">
+            UB Attributes
+        </a>
+
+    </nav>
+
+
+    <main class="container">
+
+
+        <!-- =====================================
+             INTRODUCTION
+        ===================================== -->
+
+        <section class="intro">
+
+            <h2>
+                UB Core Values
+            </h2>
+
+            <p>
+                Every UBian is expected to possess the UB Core Values:
+                Faith in God (Spirit), Love of Wisdom (Intellect), and
+                Service to Fellowmen (Purpose). These values guide students
+                in their academic, personal, and professional development.
+                They are also connected to the UB Attributes known as BEST,
+                which help develop students into responsible and capable
+                individuals.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             FAITH IN GOD
+        ===================================== -->
+
+        <section class="value-card" id="faith">
+
+            
+            <img
+                src="c:\Users\earlm\Downloads\faithingod.png"
+                alt="Faith in God"
+            >
+
+            <div class="value-content">
+
+                <h2>
+                    Faith in God
+                </h2>
+
+                <h3>
+                    Spirit
+                </h3>
+
+                <p>
+                    Prayers help me stay calm and remember what is important in life. It reminds me 
+                    to be thankful for the things I have and the people around me. My faith also
+                     gives me strength when I face problems and challenges. As a student, I try to 
+                     do what is right and treat other people with respect.I believe that trusting
+                      God can help guide me in my daily decisions. Having faith also reminds me to
+                       stay humble and keep doing my best.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             LOVE OF WISDOM
+        ===================================== -->
+
+        <section class="value-card" id="wisdom">
+
+            <img
+                src="c:\Users\earlm\Downloads\loveofwisdom.png"
+                alt="Love of Wisdom"
+            >
+
+            <div class="value-content">
+
+                <h2>
+                    Love of Wisdom
+                </h2>
+
+                <h3>
+                    Intellect
+                </h3>
+
+                <p>
+                    I like sharing what I know with my classmates, especially when it 
+                    comes to learning about the Bible. I sometimes teach my classmate 
+                    how to read and understand the Bible. We read together and talk about 
+                    what we learn from it. I also learn new things from our conversations
+                     and from the questions my classmate asks. For me, learning is
+                     better when you can share it with someone else. It reminds me that we
+                      can always learn something new from each other.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SERVICE TO FELLOWMEN
+        ===================================== -->
+
+        <section class="value-card" id="service">
+
+            <img
+                src="c:\Users\earlm\Downloads\servicetofellowmen2.png"
+            >
+
+            <div class="value-content">
+
+                <h2>
+                    Service to Fellowmen
+                </h2>
+
+                <h3>
+                    Purpose
+                </h3>
+
+                <p>
+                   We serve God by praying and worshiping together. Being together makes us 
+                   feel closer and helps us support each other. We learn to help and care for 
+                   the people around us. Serving God is not only about praying, but also about
+                    doing good things for others. We can show our faith by being kind and helpful. 
+                    By being together, we can encourage each other to do good and help others.
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             UB ATTRIBUTES (BEST)
+        ===================================== -->
+
+        <section class="attributes-section" id="attributes">
+
+            <h2>
+                UB Attributes (BEST)
+            </h2>
+
+            <p class="attributes-intro">
+                The UB Attributes help me become a better student and prepare for my future. 
+                B means Builder and Innovator of Knowledge, which reminds me to learn new things 
+                and come up with my own ideas. E means Efficient Professional and Effective Communicator, 
+                which teaches me to do my work properly and communicate well with others. S means Social, 
+                Moral and Global-Minded Citizen, which reminds me to respect and help the people around me. 
+                T means Transformed Lifelong Learner, which encourages me to keep learning even after I finish school.
+                 I can use these four attributes in my studies, especially when working on coding projects and working with my classmates.
+            </p>
+
+
+            <div class="attributes-container">
+
+
+                <!-- B -->
+
+                <div class="attribute-card">
+
+                    <div class="letter">
+                        B
+                    </div>
+
+                    <h3>
+                        Builder and Innovator of Knowledge
+                    </h3>
+
+                    <p>
+                       
+                    </p>
+
+                </div>
+
+
+                <!-- E -->
+
+                <div class="attribute-card">
+
+                    <div class="letter">
+                        E
+                    </div>
+
+                    <h3>
+                        Efficient Professional and Effective Communicator
+                    </h3>
+
+                    <p>
+                        
+
+                </div>
+
+
+                <!-- S -->
+
+                <div class="attribute-card">
+
+                    <div class="letter">
+                        S
+                    </div>
+
+                    <h3>
+                        Social, Moral and Global-Minded Citizen
+                    </h3>
+
+                    <p>
+                        
+
+                </div>
+
+
+                <!-- T -->
+
+                <div class="attribute-card">
+
+                    <div class="letter">
+                        T
+                    </div>
+
+                    <h3>
+                        Transformed Lifelong Learner
+                    </h3>
+
+                    <p>
+                       
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ===================================== -->
+
+    <footer>
+
+        <p>
+            University of Batangas
+        </p>
+
+        <p>
+            Rizal Works and life | UB Core Values | UB Attributes
+        </p>
+        
+    </p>
+    By Earl Medric R. Caringal |
+    BSIT-1B
+</p>
+
+    </foo   ter>
+
+
+</body>
+</html>
+```
